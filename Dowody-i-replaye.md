@@ -1,5 +1,7 @@
 # Dowody i replaye
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Evidence-and-replays)
+
 Wynik testu jest przypisany do konkretnego uruchomienia. Numer rewizji,
 hash kodu i zestaw zależności pozwalają rozpoznać, czy oglądamy tę samą wersję.
 

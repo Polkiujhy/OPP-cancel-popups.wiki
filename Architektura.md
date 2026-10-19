@@ -1,5 +1,7 @@
 # Architektura i źródła
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Architecture)
+
 W publicznym repozytorium edytujemy `source/*.galaxy`. Kolejność siedmiu modułów
 określa `tools/galaxy_sources.json`.
 

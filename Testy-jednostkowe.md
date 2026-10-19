@@ -1,5 +1,7 @@
 # Testy jednostkowe — bez zależności zewnętrznych
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Unit-tests)
+
 W publicznym repozytorium:
 
 ```bash

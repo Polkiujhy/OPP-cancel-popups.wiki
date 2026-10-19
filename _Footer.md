@@ -1,1 +1,1 @@
-OPP Cancel Popups — [repozytorium](https://github.com/Polkiujhy/OPP-cancel-popups) · Dokumentacja z 2026-10-19.
+OPP Cancel Popups — [Repozytorium / Repository](https://github.com/Polkiujhy/OPP-cancel-popups) · [Polski](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Home) / [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Home-EN) · 2026-10-19.

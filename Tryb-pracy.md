@@ -1,5 +1,7 @@
 # Tryb pracy
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Workflow)
+
 Pracujemy nad konkretnym zachowaniem obserwowanym w grze. Użytkownik określa
 oczekiwany wynik i ważne decyzje produktu; agent odtwarza problem, bada kod,
 przygotowuje zmianę i zbiera dowody. Rytm odbiorów ustalamy dla zadania.

@@ -1,5 +1,7 @@
 # Observer PlusPlus — osobna naprawiona zależność
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Observer-PlusPlus)
+
 Oryginalny Observer PlusPlus jest autorstwa **nice__username / ESLMaps**.
 Nasza nakładka korzysta z jego funkcji i z GameHeart.
 

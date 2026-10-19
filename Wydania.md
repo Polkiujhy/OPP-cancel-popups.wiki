@@ -1,5 +1,7 @@
 # Wydania
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Releases)
+
 Battle.net dostarcza gotowy mod i jego zależności. GitHub dostarcza własne
 źródła, narzędzia i paczkę integracyjną dla autora moda. ZIP integracyjny
 nie jest samodzielnym dokumentem do uruchomienia w grze.

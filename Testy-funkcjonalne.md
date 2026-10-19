@@ -1,5 +1,7 @@
 # Testy funkcjonalne — z zależnościami
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Functional-tests)
+
 Testy funkcjonalne sprawdzają rzeczywiste elementy integracji. Oddzielamy działanie
 patchera na cudzych komponentach od zachowania Galaxy w silniku SC2.
 

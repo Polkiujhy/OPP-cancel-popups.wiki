@@ -1,5 +1,7 @@
 # OPP Cancel Popups
 
+**Język / Language:** **Polski** | [English](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Home-EN)
+
 OPP Cancel Popups dodaje obserwatorom i sędziom StarCraft II powiadomienia
 o anulowaniach. Obsługuje budowy, produkcję i badania, addony, anulowalne
 przemiany oraz warp-iny rzeczywiście przerwane utratą zasilania Prisma/Pylona.
