@@ -1,0 +1,8 @@
+- [Start](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Home)
+- [Tryb pracy](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Tryb-pracy)
+- [Architektura](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Architektura)
+- [Testy jednostkowe](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Testy-jednostkowe)
+- [Testy funkcjonalne](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Testy-funkcjonalne)
+- [Dowody i replaye](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Dowody-i-replaye)
+- [Obs++](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/ObsPlusPlus)
+- [Wydania](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Wydania)

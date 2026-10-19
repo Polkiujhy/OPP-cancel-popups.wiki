@@ -11,16 +11,14 @@ kompilacji Galaxy i próby w SC2.
 
 | Chcę… | Gdzie zajrzeć |
 | --- | --- |
-| Zrozumieć współpracę użytkownika i agenta | [Tryb pracy](Tryb-pracy.md) |
-| Zmienić kod i bezpiecznie go wygenerować | [Architektura](Architektura.md) |
-| Uruchomić testy bez gry | [Testy jednostkowe](Testy-unit.md) |
-| Sprawdzić zależność lub zachowanie w SC2 | [Testy funkcjonalne](Testy-functional.md) |
-| Ocenić, czy wynik ma wystarczające dowody | [Dowody i replaye](Dowody-i-replaye.md) |
-| Użyć naprawionego Observer PlusPlus | [Obs++](ObsPlusPlus.md) |
-| Przygotować i sprawdzić publikację | [Wydania](Wydania.md) |
+| Zrozumieć współpracę użytkownika i agenta | [Tryb pracy](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Tryb-pracy) |
+| Zmienić kod i bezpiecznie go wygenerować | [Architektura](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Architektura) |
+| Uruchomić testy bez gry | [Testy jednostkowe](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Testy-jednostkowe) |
+| Sprawdzić zależność lub zachowanie w SC2 | [Testy funkcjonalne](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Testy-funkcjonalne) |
+| Ocenić, czy wynik ma wystarczające dowody | [Dowody i replaye](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Dowody-i-replaye) |
+| Użyć naprawionego Observer PlusPlus | [Obs++](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/ObsPlusPlus) |
+| Przygotować i sprawdzić publikację | [Wydania](https://github.com/Polkiujhy/OPP-cancel-popups/wiki/Wydania) |
 
 Gotowy mod jest na Battle.net jako **OPP Cancel Popups**. Repozytorium GitHub
 zawiera własne źródła i narzędzia, a także instrukcje integracji dla autorów
 modów. Pełny Observer PlusPlus jest osobną zależnością.
-
-**Szkic do przeglądu — jeszcze nieopublikowany.**
